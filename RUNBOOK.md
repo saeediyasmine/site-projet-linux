@@ -4,7 +4,7 @@
 
 - Fournisseur : AWS EC2 (région eu-north-1)
 - Système : Debian GNU/Linux 13 (trixie)
-- IP publique : <À COMPLÉTER>
+- IP publique : M: 37.69.216.174 | Y: 88.166.64.200
 - Rôle : serveur web Nginx pour un site statique, avec scripts de déploiement et de monitoring
 
 ## 2. Accès
